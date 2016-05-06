@@ -1,0 +1,1 @@
+[Rules](https://github.com/ClumsyHunter/SRSP/wiki/Rules)
