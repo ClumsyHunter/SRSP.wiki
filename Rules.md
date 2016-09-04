@@ -10,9 +10,9 @@
 
 * Might/ armor seed, pills, mega dash juices and any form of health/ stamina enhancing item is allowed but we suggest not consuming them in a manner that would leave an empty slot in your item pouch as it cannot be verified what occupied that slot. 
 
-* **Adrenaline and Heroic runs are allowed but they will be labeled as such**.
+* **Adrenaline runs are allowed but they will be labeled as such**.
 
-* Felyne weakener, Heroics, Fortify and **any food buff is permitted**.
+* Felyne weakener, Heroics (again, will be labeled as such), Fortify and **any food buff is permitted**.
 
 * Any DLC equipment is also allowed.
 
