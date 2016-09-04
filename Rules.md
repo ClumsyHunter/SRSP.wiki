@@ -4,7 +4,7 @@
 
 * **No impossible charms** either please. As long as your charms fit the boundaries of possible values they are allowed to be used in your submissions regardless of how they were obtained.
 
-* No flash bombs unless fighting any form of Kushala Daora. Sonic bombs, smoke bombs or any damage bomb (i.e. S, L, L+ bombs) are not encouraged; **30 seconds will be added to your time per bomb**. Submission will not be registered if traps are used. However, **felvine bombs and dung bombs are allowed**.
+* No flash bombs unless fighting any form of Kushala Daora. Sonic bombs, smoke bombs or any damage bomb (i.e. L, L+ bombs) are not encouraged; **30 seconds will be added to your time per bomb** -exception is given to Small Barrel bombs as they are required to set up Heroic runs and don't deal enough damage to make them viable in speedruns on their own. Submission will not be registered if traps are used. However, **felvine bombs and dung bombs are allowed**.
 
 * You may take your Palico or Palicos on a quest with you but **2 minutes will be added** to your time if you do. As such it is severely discouraged to take your feline companion with you.
 
@@ -14,7 +14,7 @@
 
 * Felyne weakener, Heroics, Fortify and **any food buff is permitted**.
 
-* **Any DLC equipment is also allowed**.
+* Any DLC equipment is also allowed.
 
 * **Multiplayer runs are welcome but are separate to solo submissions. Same rules apply for multiplayer hunts**.
 
@@ -24,14 +24,16 @@
 
 * Guild Quests are allowed as long as they are **level 140 only**. This is done for the sake of uniformity. 
 
-* **Relic armor is allowed**.
+* Relic armor is allowed.
 
 * **Relic weapon runs belong to a separate category. Both solo and multiplayer relic runs are allowed**.
 
 -------------------------**MHX/Gen Specific Rules** -------------------------
 
-* **Prowler is counted as a weapon so runs made with a prowler are allowed**.  
+* Prowler is counted as a weapon so runs made with a prowler are allowed.  
 
-  
+* All Prowler or Palico skills and abilities are allowed.
+
+*  Flash S ammo is allowed.
     
 
