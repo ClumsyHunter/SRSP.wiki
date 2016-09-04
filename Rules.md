@@ -18,7 +18,7 @@
 
 * **Multiplayer runs are welcome but are separate to solo submissions. Same rules apply for multiplayer hunts**.
 
------------------------------------------**MH4U Specific Rules**------------------------------------
+--------------------------------------**MH4U Specific Rules**---------------------------------
 
 * Honed weapons are admissible no matter the hone. 
 
@@ -28,7 +28,7 @@
 
 * **Relic weapon runs belong to a separate category. Both solo and multiplayer relic runs are allowed**.
 
--------------------------------------**MHX/Gen Specific Rules**-------------------------------------
+----------------------------------**MHX/Gen Specific Rules**----------------------------------
 
 * **Prowler is counted as a weapon so runs made with a prowler are allowed**.  
 
